@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compayible"content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ОСББ</title>
+   
+    
+    <link rel="stylesheet"href="power/osbb.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+
+</head>
+<body>
+   
+    <!-- Header 1-->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+           <a href="#home">
+          <img src="static/fonts/богданбуд.png" alt="ОСББ ЛЕМКІВСКИЙ" />
+         </a>
+         </div>
+            
+
+
+
+            <div class="header-info">
+            
+                <nav class="nav">
+                    <a href="#home" class="active">Головна</a>
+                    <a href="index11.html" class="active">Про нас </a>
+                    <a href="news.html" class="active" >Новини</a>
+                    
+                    <a href="index.html" class="active" >Часті запитання</a>
+                     <a href="Kontakt.html">Контакти</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+<!-- Hero Section 2-->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Завжди оn-line зі своїм будинком!</h1>
+            <p>ОСББ ЛЕМКІВСКИЙ</p>
+            <a href="index2.html"  class="cta-button">ПЕРЕГЛЯНУТИ ПРЕЗЕНТАЦІЮ</a>
+            <a href="index2.html"  class="cta-button">ЯК ПІДКЛЮЧИТИСЬ </a>
+             <a href="index3.html"  class="cta-button"> ЗВОРОТНІЙ ЗВЯЗОК</a>
+             
+        </div>
+        <div class="wave"></div>
+    </section>
+
+
+    <!-- Section 3-->
+ 
+   
+ <section class="main-section">
+        <!-- Колонка "Про нас" -->
+        <div class="column">
+            <h2 class="column-title">Про нас</h2>
+            <p class="about-text">
+               ОСББ ЛЕМКІВСКИЙ  є online-сервісом, який допоможе налагодити ефективне управління будинком, контролювати якість наданих послуг, отримувати актуальну інформацію, вести свій особистий кабінет та заощаджувати час на оплату рахунків.
+            </p>
+            <p class="about-text">
+                <span class="highlight-text">Програмний комплекс слугуватиме для всіх учасників надійним інструментом для контролю якості наданих послуг!</span>
+            </p>
+        </div>
+
+        <!-- Колонка "Наш сервіс" -->
+        <div class="column">
+            <h2 class="column-title">Наш сервіс</h2>
+            
+            <div class="service-item">
+                <div class="service-header" onclick="toggleAccordion(this)">
+                    
+                    <div class="service-content">
+                        <h3>Управляючій компанії</h3>
+                    </div>
+                    <div class="arrow">▼</div>
+                </div>
+                <div class="service-details">
+                    <p>Професійний інструмент для ведення ефективної діяльності з управління будинками. Зручний механізм управління персоналом, повний контроль за станом виконання завдань.</p>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <div class="service-header" onclick="toggleAccordion(this)">
+                   
+                    <div class="service-content">
+                        <h3>Голові правління ОСББ</h3>
+                    </div>
+                    <div class="arrow">▼</div>
+                </div>
+                <div class="service-details">
+                    <p>Ефективні інструменти для управління ОСББ, контроль бюджету, ведення протоколів засідань, взаємодія з мешканцями та управляючими компаніями.</p>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <div class="service-header" onclick="toggleAccordion(this)">
+                    
+                    <div class="service-content">
+                        <h3>Мешканцам будинку</h3>
+                    </div>
+                    <div class="arrow">▼</div>
+                </div>
+                <div class="service-details">
+                    <p>Особистий кабінет для мешканців, онлайн оплата комунальних послуг, подача заявок, відстеження стану виконання робіт, спілкування з управляючою компанією.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Колонка "Останні новини" -->
+        <div class="column">
+            <h2 class="column-title">Останні новини</h2>
+            
+            <div class="news-item">
+                <div class="news-image">
+                    Зображення новини
+                </div>
+                <h3 class="news-title">
+                   Пасічна — один з найбільших мікрорайонів Івано-Франківська, розташований у західній частині міста на теренах колишнього приміського села
+                </h3>
+                <div class="news-date">
+                    <span>17 травня 2025</span>
+                    <a href="#" class="read-more">Читати далі...</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+    <!-- Section 4-->
+
+
+
+           <div class="feedback-banner">
+        <h1 class="feedback-text">У Вас виникли запитання?</h1>
+        <button class="feedback-btn" onclick="handleFeedback()">Зворотній зв'язок</button>
+    </div>
+        
+    </div>
+ </section>
+
+
+ <!-- наші партнери-->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Наші партнери</h2>
+            
+           <img src="power/imege/ПАРТНЕРИ.png">
+            
+        </div>
+    </section>
+
+    <!-- Footer 6-->
+  <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Про сервіс</h3>
+                <p>ОСББ ЛЕМКІВСКИЙ – надійний інструмент для реалізації ваших прав. Гарант прозорості та надання якісних послуг!</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Контакти</h3>
+                <div class="contact-info">м. Івано-Франківськ вул. Пасічна 15, 39</div>
+                <div class="contact-info">мобільний: 0502265978</div>
+                <div class="contact-info">телефон: (0432) 65-11-55</div>
+                <div class="contact-info">e-mail: <a href="mailto:support@proosbb.com">bojkiv1989@gamail.com</a></div>
+            </div>
+
+            <div class="footer-column notification-section">
+                <h3>Повідомити про помилку</h3>
+                <p>Будемо вдячні Вам за пропозиції щодо покращення нашого сервісу!</p>
+                <div class="email-form">
+                    <input type="email" class="email-input" placeholder="Опис помилки">
+                    <button type="submit" class="submit-btn">OK</button>
+                </div>
+            </div>
+
+            
+    <script>
+        function toggleAccordion(element) {
+            const item = element.closest('.service-item');
+            const details = item.querySelector('.service-details');
+            const header = item.querySelector('.service-header');
+            
+            // Закрити всі інші акордеони
+            const allItems = document.querySelectorAll('.service-item');
+            allItems.forEach(otherItem => {
+                if (otherItem !== item) {
+                    const otherDetails = otherItem.querySelector('.service-details');
+                    const otherHeader = otherItem.querySelector('.service-header');
+                    otherDetails.classList.remove('active');
+                    otherHeader.classList.remove('active');
+                }
+            });
+            
+            // Перемикнути поточний акордеон
+            details.classList.toggle('active');
+            header.classList.toggle('active');
+        }
+
+        // Пагінація новин
+        document.querySelectorAll('.pagination-dot').forEach((dot, index) => {
+            dot.addEventListener('click', function() {
+                document.querySelectorAll('.pagination-dot').forEach(d => d.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+

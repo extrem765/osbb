@@ -1,0 +1,924 @@
+/* Основні стилі */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+
+
+
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+   
+}
+
+
+/* Header 1*/
+.header {
+background: rgba(255, 255, 255, 0.95);
+padding: 10px 0;
+position: fixed;
+width: 100%;
+top: 0;
+z-index: 1000;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+backdrop-filter: blur(10px);
+}
+
+.header-container {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 20px;
+}
+
+.logo img {
+display: block;
+max-width: 150px; /* або скільки потрібно */
+height: auto;     /* щоб пропорції зберігались */
+margin-top: 0%;
+margin-bottom: 0%;
+}
+
+.logo::before {
+           
+background: #4CAF50;
+color: white;
+width: 30px;
+height: 30px;
+border-radius: 4px;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-right: 10px;
+font-size: 18px;
+}
+
+.header-info {
+display: flex;
+align-items: center;
+gap: 30px;
+}
+
+.phone {
+            
+color: #2c5530;
+font-weight: bold;
+font-size: 18px;
+text-decoration: none;
+}
+
+.phone::before {
+content: "";
+padding: 5px;
+}
+
+.nav a {
+font-family: 'Montserrat', sans-serif; /* Новий шрифт */
+text-decoration: none;
+color: #333;
+font-weight: 500;
+transition: color 0.3s ease;
+position: relative;
+}
+.nav {
+display: flex;
+gap: 30px;
+}
+
+       
+
+.nav a:hover {
+color: #4CAF50;
+}
+
+.nav a.active::before {
+
+margin-right: 5px;}
+
+/* Hero Section 2*/
+.hero {
+background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('file:///C:/new%20proekt%20js=react/power/imege/section%201.jpg');
+background-size: cover;
+background-position: center;
+height: 700px;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+position: relative;
+}
+
+/* Hero Content */
+.hero-content {
+    z-index: 2;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+    font-weight: 400;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+}
+
+/* ПРОЗОРІ КНОПКИ - ЯК НА ФОТО */
+.cta-button {
+    display: inline-block;
+    margin: 0 8px 15px 8px;
+    padding: 14px 28px;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    background: transparent; /* ПРОЗОРИЙ ФОН */
+    color: white;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400; /* Тонший шрифт для кнопок */
+    font-size: 12px;
+    letter-spacing: 1.5px; /* Більший інтервал між літерами */
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0; /* Прямокутні кнопки як на фото */
+}
+
+/* Ефект при наведенні */
+/* Hero Content */
+.hero-content {
+    z-index: 2;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+    font-weight: 400;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+}
+
+/* ПРОЗОРІ КНОПКИ - ЯК НА ФОТО */
+.cta-button {
+    display: inline-block;
+    margin: 0 8px 15px 8px;
+    padding: 14px 28px;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    background: transparent; /* ПРОЗОРИЙ ФОН */
+    color: white;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400; /* Тонший шрифт для кнопок */
+    font-size: 12px;
+    letter-spacing: 1.5px; /* Більший інтервал між літерами */
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0; /* Прямокутні кнопки як на фото */
+}
+
+/* Ефект при наведенні */
+
+
+
+/* Hero Content */
+.hero-content {
+    z-index: 2;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+    font-weight: 400;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+}
+
+/* ПРОЗОРІ КНОПКИ - ЯК НА ФОТО */
+.cta-button {
+    display: inline-block;
+    margin: 0 8px 15px 8px;
+    padding: 14px 28px;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    background: transparent; /* ПРОЗОРИЙ ФОН */
+    color: white;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400; /* Тонший шрифт для кнопок */
+    font-size: 12px;
+    letter-spacing: 1.5px; /* Більший інтервал між літерами */
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0; /* Прямокутні кнопки як на фото */
+}
+
+/* Ефект при наведенні */
+
+.cta-button:hover {
+    background: rgba(255, 255, 255, 1); /* Білий фон */
+    border-color: rgba(255, 255, 255, 1);
+    color: #333; /* Чорний текст */
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Адаптивність */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.4rem;
+    }
+    
+    .cta-button {
+        display: block;
+        margin: 10px auto;
+        max-width: 280px;
+    }
+    
+    .nav {
+        display: none; /* Приховати навігацію на мобільних */
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+}
+/* section 3 */
+    .main-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            padding-top: 60px;
+            padding-bottom: 60PX;
+        }
+
+        .column {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .column-title {
+            font-size: 24px;
+            color: #333333;
+            margin-bottom: 25px;
+            font-weight: 400;
+            text-align: center;
+            position: relative;
+        }
+
+        .column-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 2px;
+            background: #4a9eff;
+        }
+
+        /* Стилі для колонки "Про нас" */
+        .about-text {
+            line-height: 1.6;
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .highlight-text {
+            background: black;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 600;
+        }
+
+        /* Стилі для колонки "Наш сервіс" */
+        .service-item {
+            margin-bottom: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .service-item:hover {
+            border-color: #b1becc;
+            box-shadow: 0 5px 20px rgba(74, 158, 255, 0.15);
+        }
+
+        .service-header {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .service-header:hover {
+            background: rgba(74, 158, 255, 0.05);
+        }
+
+        .service-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: white;
+            font-size: 18px;
+            transition: all 0.3s ease;
+        }
+
+        .service-item:hover .service-icon {
+            transform: scale(1.05);
+        }
+
+        .service-content h3 {
+            color: #333;
+            font-size: 18px;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .arrow {
+            margin-left: auto;
+            transition: transform 0.3s ease;
+            color: #4a9eff;
+            font-size: 12px;
+        }
+
+        .service-header.active .arrow {
+            transform: rotate(180deg);
+        }
+
+        .service-details {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            background: white;
+        }
+
+        .service-details.active {
+            max-height: 200px;
+            padding: 15px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .service-details p {
+            margin: 0;
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Стилі для колонки "Останні новини" */
+        .news-item {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .news-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .news-image {
+            width: 100%;
+            height: 150px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 14px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .news-title {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .news-date {
+            font-size: 12px;
+            color: #999;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .read-more {
+            color: #4a9eff;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 16px;
+            border: 2px solid #4a9eff;
+            border-radius: 25px;
+            background: rgba(74, 158, 255, 0.1);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(74, 158, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .read-more:hover {
+            text-decoration: none;
+            background: rgba(74, 158, 255, 0.2);
+            box-shadow: 0 0 25px rgba(74, 158, 255, 0.6), 
+                       0 0 50px rgba(74, 158, 255, 0.4);
+            transform: translateY(-2px);
+            border-color: #66b3ff;
+            color: #66b3ff;
+        }
+
+        .read-more::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .read-more:hover::before {
+            left: 100%;
+        }
+
+        .news-pagination {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .pagination-dot {
+            width: 30px;
+            height: 4px;
+            background: #ddd;
+            border-radius: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .pagination-dot.active {
+            background: #4a9eff;
+            width: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .main-section {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 20px 15px;
+            }
+            
+            .column {
+                padding: 20px;
+            }
+            
+            .column-title {
+                font-size: 20px;
+            }
+        }
+
+
+        /* Стилі для колонки секції 4 */
+      .feedback-banner {
+            background: linear-gradient(135deg, #4a9eff, #3182ce);
+            padding: 40px 20px;
+            text-align: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .feedback-text {
+            color: white;
+            font-size: 32px;
+            font-weight: 300;
+            margin: 0 0 30px 0;
+            letter-spacing: 0.5px;
+        }
+
+        .feedback-btn {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: 400;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .feedback-btn:hover {
+            background: white;
+            color: #3182ce;
+            transform: translateY(-2px);
+        }
+   
+
+    /* Стилі для 5 ctrws]*/
+
+
+
+        .contact {
+    padding: 60px 0;
+    background-color:white;
+}
+
+.contact .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.contact img {
+    max-width: 120%;
+    width: 120%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transform: scale(1.1);
+}
+
+
+        .footer {
+            background-color: #2c2c2c;
+            color: #999;
+            padding: 40px 0;
+           margin: 0;
+        }
+
+
+
+
+         
+
+          
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr auto;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .footer-column h3 {
+            color: #fff;
+            font-size: 18px;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .footer-column p, .footer-column a {
+            color: #999;
+            font-size: 14px;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-column a:hover {
+            color: #fff;
+        }
+
+        .contact-info {
+            margin-bottom: 8px;
+        }
+
+        .notification-section {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .notification-section p {
+            margin-bottom: 15px;
+            max-width: 250px;
+        }
+
+        .email-form {
+            display: flex;
+            gap: 0;
+        }
+
+        .email-input {
+            background: transparent;
+            border: 1px solid #555;
+            color: #999;
+            padding: 10px 15px;
+            font-size: 14px;
+            width: 200px;
+            border-radius: 0;
+        }
+
+        .email-input::placeholder {
+            color: #666;
+        }
+
+        .email-input:focus {
+            outline: none;
+            border-color: #4a9eff;
+            color: #fff;
+        }
+
+        .submit-btn {
+            background: #4a9eff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 0;
+        }
+
+        .submit-btn:hover {
+            background: #3182ce;
+        }
+
+        @media (max-width: 768px) {
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                text-align: center;
+            }
+
+            .email-form {
+                justify-content: center;
+            }
+
+            .notification-section {
+                align-items: center;
+            }
+
+            .notification-section p {
+                text-align: center;
+            }
+        }
+
+
+
+.about-us {
+    padding: 80px 0;
+    background-color: #f8f9fa;
+}
+
+.about-us .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.about-us h2 {
+    font-size: 36px;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 40px;
+    text-align: left;
+    font-family: Georgia, serif;
+}
+
+.about-us p {
+    font-size: 21px;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 25px;
+    text-align: justify;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 300;
+}
+
+.about-us p:last-child {
+    margin-bottom: 0;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+    .about-us {
+        padding: 60px 0;
+    }
+}
+   
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding-top: 100px;
+            padding-bottom: 100px;
+        }
+
+        .faq-title {
+            text-align: center;
+            font-size: 32px;
+            color: #333;
+            margin-bottom: 50px;
+            font-weight: 400;
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .faq-item {
+            background: #e9ecef;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            align-self: start;
+        }
+
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            font-size: 16px;
+            color: #495057;
+            line-height: 1.4;
+            position: relative;
+            transition: all 0.3s ease;
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+        }
+
+        .faq-question:hover {
+            background-color: #dee2e6;
+        }
+
+        .faq-question::after {
+            content: '+';
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 20px;
+            font-weight: bold;
+            color: #6c757d;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-question::after {
+            transform: translateY(-50%) rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 20px;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 20px;
+        }
+
+        .faq-answer p {
+            color: #495057;
+            line-height: 1.6;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .faq-answer ol {
+            margin-left: 20px;
+            color: #495057;
+        }
+
+        .faq-answer ol li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .faq-answer strong {
+            color: #333;
+        }
+
+        .highlight-text {
+            color: #007bff;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .faq-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .faq-title {
+                font-size: 24px;
+                margin-bottom: 30px;
+            }
+            
+            .faq-question {
+                font-size: 14px;
+                padding: 15px;
+            }
+            
+            .faq-answer {
+                padding: 0 15px;
+            }
+            
+            .faq-item.active .faq-answer {
+                padding: 15px;
+            }
+        }
